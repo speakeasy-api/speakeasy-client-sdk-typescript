@@ -6,11 +6,11 @@
 import { CliEvent } from "@speakeasy-api/speakeasy-client-sdk-typescript/sdk/models/shared";
 
 let value: CliEvent = {
-  createdAt: new Date("2024-06-29T13:14:36.159Z"),
+  createdAt: new Date("2025-06-30T09:17:22.877Z"),
   executionId: "<id>",
   id: "<id>",
   interactionType: "CONFIGURE",
-  localStartedAt: new Date("2026-12-31T06:45:11.818Z"),
+  localStartedAt: new Date("2027-12-31T06:46:08.468Z"),
   speakeasyApiKeyName: "<value>",
   speakeasyVersion: "<value>",
   success: true,

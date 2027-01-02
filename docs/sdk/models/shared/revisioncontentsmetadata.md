@@ -7,7 +7,7 @@ import { RevisionContentsMetadata } from "@speakeasy-api/speakeasy-client-sdk-ty
 
 let value: RevisionContentsMetadata = {
   containsCodeSamples: true,
-  createdAt: new Date("2026-12-31T02:32:30.098Z"),
+  createdAt: new Date("2027-12-31T02:33:40.582Z"),
   description: "bidet singe kowtow crafty nor obscure",
   hash: "<value>",
   namespace: "<value>",

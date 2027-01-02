@@ -8,12 +8,12 @@ import { User } from "@speakeasy-api/speakeasy-client-sdk-typescript/sdk/models/
 let value: User = {
   admin: false,
   confirmed: true,
-  createdAt: new Date("2025-05-13T16:11:15.518Z"),
+  createdAt: new Date("2026-05-14T05:16:03.953Z"),
   displayName: "Justina.Smith",
   email: "Deon11@hotmail.com",
   emailVerified: true,
   id: "<id>",
-  updatedAt: new Date("2026-03-27T17:41:37.781Z"),
+  updatedAt: new Date("2027-03-27T23:48:32.655Z"),
   whitelisted: true,
 };
 ```

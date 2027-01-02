@@ -8,7 +8,7 @@ import { CreateWorkspaceTokenRequest } from "@speakeasy-api/speakeasy-client-sdk
 let value: CreateWorkspaceTokenRequest = {
   workspaceToken: {
     alg: "<value>",
-    createdAt: new Date("2024-10-17T04:12:26.286Z"),
+    createdAt: new Date("2025-10-17T21:51:11.153Z"),
     id: "<id>",
     key: "<key>",
     name: "<value>",

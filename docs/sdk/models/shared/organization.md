@@ -9,13 +9,13 @@ import { Organization } from "@speakeasy-api/speakeasy-client-sdk-typescript/sdk
 
 let value: Organization = {
   accountType: "enterprise",
-  createdAt: new Date("2024-06-28T18:21:41.585Z"),
+  createdAt: new Date("2025-06-29T14:25:30.324Z"),
   id: "<id>",
   name: "<value>",
   slug: "<value>",
   ssoActivated: false,
   telemetryDisabled: false,
-  updatedAt: new Date("2025-01-28T03:29:26.043Z"),
+  updatedAt: new Date("2026-01-28T18:52:53.556Z"),
 };
 ```
 
@@ -31,6 +31,6 @@ let value: Organization = {
 | `name`                                                                                        | *string*                                                                                      | :heavy_check_mark:                                                                            | N/A                                                                                           |
 | `slug`                                                                                        | *string*                                                                                      | :heavy_check_mark:                                                                            | N/A                                                                                           |
 | `ssoActivated`                                                                                | *boolean*                                                                                     | :heavy_check_mark:                                                                            | N/A                                                                                           |
-| `ssoConnectionId`                                                                             | *string*                                                                                      | :heavy_minus_sign:                                                                            | N/A                                                                                           |
 | `telemetryDisabled`                                                                           | *boolean*                                                                                     | :heavy_check_mark:                                                                            | N/A                                                                                           |
 | `updatedAt`                                                                                   | [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) | :heavy_check_mark:                                                                            | N/A                                                                                           |
+| `workosId`                                                                                    | *string*                                                                                      | :heavy_minus_sign:                                                                            | N/A                                                                                           |

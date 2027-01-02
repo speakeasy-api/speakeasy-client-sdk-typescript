@@ -7,8 +7,8 @@ import { UpdateWorkspaceSettingsRequest } from "@speakeasy-api/speakeasy-client-
 
 let value: UpdateWorkspaceSettingsRequest = {
   workspaceSettings: {
-    createdAt: new Date("2025-01-10T14:49:22.396Z"),
-    updatedAt: new Date("2024-02-11T06:08:15.713Z"),
+    createdAt: new Date("2026-01-11T06:35:51.664Z"),
+    updatedAt: new Date("2025-02-11T05:14:03.436Z"),
     webhookUrl: "https://damaged-role.org",
     workspaceId: "<id>",
   },
