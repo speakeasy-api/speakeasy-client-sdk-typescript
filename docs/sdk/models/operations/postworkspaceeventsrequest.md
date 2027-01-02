@@ -8,11 +8,11 @@ import { PostWorkspaceEventsRequest } from "@speakeasy-api/speakeasy-client-sdk-
 let value: PostWorkspaceEventsRequest = {
   requestBody: [
     {
-      createdAt: new Date("2025-04-27T01:44:18.572Z"),
+      createdAt: new Date("2026-04-27T15:10:55.782Z"),
       executionId: "<id>",
       id: "<id>",
       interactionType: "TOMBSTONE",
-      localStartedAt: new Date("2025-11-09T15:10:21.242Z"),
+      localStartedAt: new Date("2026-11-10T00:18:43.229Z"),
       speakeasyApiKeyName: "<value>",
       speakeasyVersion: "<value>",
       success: false,

@@ -8,10 +8,10 @@ import { GetNamespacesResponse } from "@speakeasy-api/speakeasy-client-sdk-types
 let value: GetNamespacesResponse = {
   items: [
     {
-      createdAt: new Date("2024-10-18T10:46:32.430Z"),
+      createdAt: new Date("2025-10-19T04:23:36.889Z"),
       id: "<id>",
       name: "<value>",
-      updatedAt: new Date("2024-01-24T18:39:38.372Z"),
+      updatedAt: new Date("2025-01-24T18:08:23.939Z"),
     },
   ],
 };

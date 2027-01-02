@@ -10,21 +10,21 @@ import { WorkspaceAndOrganization } from "@speakeasy-api/speakeasy-client-sdk-ty
 let value: WorkspaceAndOrganization = {
   organization: {
     accountType: "oss",
-    createdAt: new Date("2024-06-22T09:04:56.583Z"),
+    createdAt: new Date("2025-06-23T05:17:08.794Z"),
     id: "<id>",
     name: "<value>",
     slug: "<value>",
     ssoActivated: true,
     telemetryDisabled: false,
-    updatedAt: new Date("2024-04-28T03:38:38.048Z"),
+    updatedAt: new Date("2025-04-29T01:03:23.889Z"),
   },
   workspace: {
-    createdAt: new Date("2026-10-08T15:14:40.826Z"),
+    createdAt: new Date("2027-10-08T17:05:31.483Z"),
     id: "<id>",
     name: "<value>",
     organizationId: "<id>",
     slug: "<value>",
-    updatedAt: new Date("2025-03-05T12:16:59.020Z"),
+    updatedAt: new Date("2026-03-06T02:52:39.696Z"),
     verified: true,
   },
 };

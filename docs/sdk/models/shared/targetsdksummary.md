@@ -11,7 +11,7 @@ let value: TargetSDKSummary = {
   generateGenLockId: "<id>",
   generateTarget: "<value>",
   id: "<id>",
-  lastEventCreatedAt: new Date("2026-10-24T01:51:35.802Z"),
+  lastEventCreatedAt: new Date("2027-10-24T03:22:09.109Z"),
 };
 ```
 

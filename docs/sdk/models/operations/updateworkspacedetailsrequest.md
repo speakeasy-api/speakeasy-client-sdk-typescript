@@ -7,12 +7,12 @@ import { UpdateWorkspaceDetailsRequest } from "@speakeasy-api/speakeasy-client-s
 
 let value: UpdateWorkspaceDetailsRequest = {
   workspace: {
-    createdAt: new Date("2024-11-15T00:00:08.537Z"),
+    createdAt: new Date("2025-11-15T17:01:01.084Z"),
     id: "<id>",
     name: "<value>",
     organizationId: "<id>",
     slug: "<value>",
-    updatedAt: new Date("2025-06-14T01:29:49.528Z"),
+    updatedAt: new Date("2026-06-14T13:53:23.588Z"),
     verified: true,
   },
 };

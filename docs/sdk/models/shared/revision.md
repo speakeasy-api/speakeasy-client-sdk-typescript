@@ -6,7 +6,7 @@
 import { Revision } from "@speakeasy-api/speakeasy-client-sdk-typescript/sdk/models/shared";
 
 let value: Revision = {
-  createdAt: new Date("2026-01-14T03:58:52.058Z"),
+  createdAt: new Date("2027-01-14T11:41:07.886Z"),
   digest:
     "sha256:6d1ef012b5674ad8a127ecfa9b5e6f5178d171b90ee462846974177fd9bdd39f",
   id: "<id>",
@@ -15,7 +15,7 @@ let value: Revision = {
     "<value 1>",
     "<value 2>",
   ],
-  updatedAt: new Date("2024-08-12T12:31:12.890Z"),
+  updatedAt: new Date("2025-08-13T07:36:13.371Z"),
 };
 ```
 
